@@ -24,3 +24,4 @@ print(count_events([
 print(count_events(["dog"]))
 
 print(count_events([]))
+
