@@ -1,0 +1,6 @@
+{
+    "terminal.integrated.env.windows": {
+        "PATH": "D:\\Anaconda3;D:\\Anaconda3\\Library\\bin;${env:PATH}"
+    },
+    "code-runner.runInTerminal": true
+}
